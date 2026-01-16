@@ -1,0 +1,102 @@
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ May 01, 2017     14:26:01                                              Page 1
+ ------------------------------------------------------------------------------
+  ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL
+  INTERPRETATION AND APPLICATION BY A REGISTERED ENGINEER ONLY
+  SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+  FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+  ------------------------------------------------------------------------------
+  SKM POWER*TOOLS FOR WINDOWS 
+  INPUT DATA REPORT 
+  COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2014
+ ------------------------------------------------------------------------------
+  ALL PU VALUES ARE EXPRESSED ON A 100 MVA BASE.
+
+  May 01, 2017     14:26:01                                              Page 2
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ Feeder Cable  MCC Bus         Motor Bus        1    480   10.0  FEET     4/0     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.0640 + J  0.0497  Ohms/1000 ft      0.2778 + J  0.2157  PU
+               Z0   Impedance: 0.2017 + J  0.1224  Ohms/1000 ft      0.8754 + J  0.5313  PU
+
+ Main Feeder   BUS-0004        Primary Bus      1  13800   10.0  FEET       6     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.5100 + J  0.0636  Ohms/1000 ft      0.0027 + J 0.00033  PU
+               Z0   Impedance: 0.8123 + J  0.1618  Ohms/1000 ft      0.0043 + J 0.00085  PU
+
+
+  May 01, 2017     14:26:01                                              Page 3
+ 
+ 
+ 
+
+                            TRANSFORMER  INPUT  DATA
+ =============================================================================================
+ TRANSFORMER    PRIMARY RECORD      VOLTS   * SECONDARY RECORD    VOLTS   FULL-LOAD    NOMINAL
+ NAME           NO NAME             L-L       NO NAME             L-L     KVA          KVA   
+ =============================================================================================
+ XMFR           Primary Bus    D  13800.0   MCC Bus        YG    480.00 1500.00      1500.00
+                Pos. Seq. Z%:    1.000 + J   5.66    (Zpu  0.666 + j   3.77 )    Shell Type
+                Zero Seq. Z%:    1.000 + J   5.66    (Sec  0.666 + j   3.77 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+
+  May 01, 2017     14:26:01                                              Page 4
+ 
+ 
+ 
+
+                             GENERATION  DATA
+ ------------------------------------------------------------------------------
+ BUS NAME       GENERATION                VOLT    SIZE   InitKW  MaxKVAR   TYPE
+ ------------------------------------------------------------------------------
+ BUS-0004       Utility                1 pu                                  SB 
+                Three Phase   Contribution: 1000.00 AMPS X/R :    8.00
+                Line to Earth Contribution:  500.00 AMPS X/R :    8.00
+                Pos  sequence impedance (100 MVA base) 0.5189 + J    4.15 PU 
+                Zero sequence impedance (100 MVA base)   2.08 + J   16.61 PU 
+
+
+  May 01, 2017     14:26:01                                              Page 5
+ 
+ 
+ 
+
+
+                                MOTOR  LOAD  DATA
+ ------------------------------------------------------------------------------
+ BUS  NAME         LOAD NAME       VOLT    SIZE     #    TYPE  EFF      PF  
+ ------------------------------------------------------------------------------
+ Motor Bus         Motor             480    100.0*  1 HP  KVA 0.93  0.80 LAG

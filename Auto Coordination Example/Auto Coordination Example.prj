@@ -1,0 +1,127 @@
+[ProjectDatabase]
+Version=8.0.07222015
+[Library]
+DemandLoadLibrary=C:\PTW32\Lib\ansi.dld
+ProtectionLibrary=C:\PTW32\Lib\PTW.LIB
+DocsPath=1
+[Application]
+Wirings=0
+Sizing=0
+AppComponentNameLen=0
+[TCC]
+AutoUpdateAF=0
+ReportTccNames=0
+ReportOnelineNames=0
+ReportCompNames=0
+ReportTccNotes=0
+ReportTccComment=0
+ReportCompNotes=0
+[One-Line]
+ColorUser0=0
+ColorUser1=128
+ColorUser2=32768
+ColorUser3=4194304
+ColorUser4=8388736
+ColorUser5=16512
+ColorUser6=8421376
+ColorUser7=4259584
+ColorBackground=16777215
+ColorSelected=16711680
+ColorOutOfService=12632256
+ColorDevEvalFailure=255
+NotEnergized=5353120
+Color3Phase=11350459
+DataStateComplete=0
+DataStateVerified=0
+DataStateEstimated=33023
+DataStateIncomplete=4259584
+FontDeviceName=Times New Roman,Regular,10
+FontDataBlock=Times New Roman,Regular,10
+FontTextBlock=Times New Roman,Regular,10
+ColorAllSymbol=1
+BusThickness=1
+LineThickness=0
+OnelineSave=10
+GridX=3
+GridY=3
+ZoomStep=20
+HorizontalSpacing=3
+VerticalSpacing=3
+DisplayEnergized=1
+SymbolOrientation=0
+BusOrientation=0
+BusNode=1
+DatablockLoad=2
+LastZoom=0
+LogfontDeviceName=-17,0,0,0,0,0,0,0,0,0,0,0,0
+LogfontDatablock=-17,0,0,0,0,0,0,0,0,0,0,0,0
+LogfontTextblock=-17,0,0,0,0,0,0,0,0,0,0,0,0
+ScheduleXSpacing=5
+ScheduleYSpacing=5
+ScheduleAutoArrange=1
+ColorUser8=5723991
+ColorUser9=2302893
+ColorUser10=14109482
+ColorUser11=8045953
+ColorUser12=16756637
+ColorUser13=13684777
+ColorUser14=12312297
+[DeviceEvaluation]
+VoltageRatingCriteria=100.000000
+SymmetricalDutyCriteria=100.000000
+AsymmetricalDutyCriteria=100.000000
+ContinuousCurrentCriteria=100.000000
+DesignCurrentCriteria=100.000000
+BusVoltageDropCriteria=5.000000
+BranchVoltageDropCriteria=3.000000
+GeneratorSizeCriteria=100.000000
+OneNodeVoltageDropCriteria=10.000000
+VoltageRatingMarginal=100.000000
+SymmetricalDutyMarginal=90.000000
+AsymmetricalDutyMarginal=90.000000
+ContinuousCurrentMarginal=90.000000
+DesignCurrentMarginal=90.000000
+BusVoltageDropMarginal=5.000000
+BranchVoltageDropMarginal=3.000000
+GeneratorSizeMarginal=90.000000
+OneNodeVoltageDropMarginal=10.000000
+ShortCircuitRating=1
+ContinuousRating=1
+ScheduleCircuits=0
+IsolatedSystem=1
+UnconnectedComponents=1
+Missing Library Reference=1
+Missing System Nominal Voltage=1
+Missing Other Input Data=1
+Protective Type=0
+Non-Protective Type=5
+Bus Type=20
+StudyMode=2
+ListMode=5
+BusOrBranch=0
+BusRatingCriteria=100.000000
+BusRatingMarginal=100.000000
+ExcludeTieBreaker=0
+ExcludePiEquivalent=0
+ShowAllBuses=0
+[Fault]
+FaultBus=Onebus
+ThreePhaseFault=1
+LineToLineFault=0
+SingleLineToGroundFault=1
+LineToLineToGroundFault=0
+TransformerTap=1
+TransformerPhaseShift=1
+PhaseOrSequence=Report phase quantities
+CalcInstruction=Initial Symmetrical RMS (with 1/2 Cycle Asym)
+[LoadFlow]
+UtilityEquivalentImpedance=1
+MaxBusVoltDrop=5.0
+MaxBranchVoltDrop=3.0
+LoadFlowMethod=1
+[LoadAnalysis]
+MotorLoadFactor=1.0
+[ReportFormat]
+line_page=55
+[Database]
+LastVersion=0

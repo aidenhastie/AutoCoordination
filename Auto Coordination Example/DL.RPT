@@ -1,0 +1,158 @@
+
+
+
+
+
+
+                                                                                 
+                                                                                 
+                                                                                 
+
+ May 01, 2017     14:26:01
+
+
+ ------------------------------------------------------------------------------
+ ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL, INTERPRETATION 
+ AND APPLICATION BY A REGISTERED ENGINEER ONLY
+ SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+ FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+ ------------------------------------------------------------------------------
+ SKM POWER*TOOLS FOR WINDOWS
+ DEMAND LOAD ANALYSIS REPORT 
+ COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2016
+ ------------------------------------------------------------------------------
+
+          *** SOLUTION COMMENTS ***
+          =========================
+
+     LOAD ANALYSIS INCLUDES ALL LOADS.
+May 01, 2017     14:26:01                                                     PAGE 2
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+                                 LOAD SUMMARY
+ ******************************************************************************
+
+ LOAD SCHEDULE FOR  BUS-0004                          13800. VOLTS LINE TO LINE
+ SOURCE OF PWR      SOURCE BUS    
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  Primary Bus       100.3      4.2     100.3      4.2     125.3      5.2  80.00 LAG  
+ ===================================================================================
+      TOTALS        100.3      4.2     100.3      4.2     125.3      5.2  80.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  MCC Bus                             480. VOLTS LINE TO LINE
+ SOURCE OF PWR      Primary Bus   
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  Motor Bus         100.3    120.6     100.3    120.6     125.3    150.8  80.00 LAG  
+ ===================================================================================
+      TOTALS        100.3    120.6     100.3    120.6     125.3    150.8  80.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  Motor Bus                           480. VOLTS LINE TO LINE
+ SOURCE OF PWR      MCC Bus       
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ LARGEST KVA MTR    100.3    120.6     100.3    120.6     125.3    150.8  80.00 LAG  
+ BRANCH LOADS
+ ===================================================================================
+      TOTALS        100.3    120.6     100.3    120.6     125.3    150.8  80.00 LAG  
+
+ 
+ LOAD SCHEDULE FOR  Primary Bus                       13800. VOLTS LINE TO LINE
+ SOURCE OF PWR      BUS-0004      
+ ===================================================================================
+ ITEM DESCRIPTION * CONNECTED MAX PH *  DEMAND  MAX PH  *  DESIGN  MAX PH * % 
+                      KVA      AMPS      KVA     AMPS       KVA     AMPS   P F
+ ===================================================================================
+ END USE LOADS
+ BRANCH LOADS
+  MCC Bus           100.3      4.2     100.3      4.2     125.3      5.2  80.00 LAG  
+ ===================================================================================
+      TOTALS        100.3      4.2     100.3      4.2     125.3      5.2  80.00 LAG  
+
+
+May 01, 2017     14:26:01                                                     PAGE 3
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+                                 LOAD SUMMARY
+ ******************************************************************************
+ May 01, 2017     14:26:01                                                     PAGE 4
+                                                                                 
+                                                                                 
+                                                                                 
+
+                        TOTAL SOURCE LOAD SUMMARY
+ ******************************************************************************
+ ==============================================================================
+ LOAD DESCRIPTION   UNITS    CONNECTED    DEMAND     DESIGN       POWER FACTOR 
+ TYPE                          LOAD        LOAD       LOAD           %
+ ==============================================================================
+ LARGEST KVA MTR     KW           80.2       80.2      100.3
+                     KVAR         60.2       60.2       75.2
+                     KVA         100.3      100.3      125.3      80.00 LAGGING
+
+ ------------------------------------------------------------------------------
+ TOTAL LOADS         KW           80.2       80.2      100.3
+                     KVAR         60.2       60.2       75.2
+                     KVA         100.3      100.3      125.3
+                     % PF         80.0       80.0       80.0
+                               LAGGING    LAGGING    LAGGING
+
+May 01, 2017     14:26:01                                                     PAGE 5
+                                                                                 
+                                                                                 
+                                                                                 
+
+
+
+
+ LOAD DEMAND TABLE
+ ==============================================================================
+ LOAD DESCRIPTION  LOAD   FIRST DEMAND SECOND DEMAND THIRD DEMAND        DESIGN
+                   TYPE     KVA   %       KVA   %      KVA   %            FACT
+ ==============================================================================
+ GEN                 K      100 100       ALL  50       ALL 100            1.00
+ LTS                 K      ALL 100       ALL 100       ALL 100            1.25
+ REC                 Z       10 100       ALL  50       ALL 100            1.00
+ OFF EQ              K      ALL 100       ALL 100       ALL 100            1.00
+ HEAT                Z      ALL 100       ALL 100       ALL 100            1.25
+ CAP                 Z      ALL 100       ALL 100       ALL 100            1.35
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ GENERAL LOADS       K      100 100       ALL  50       ALL 100            1.00
+ LIGHTING            K      ALL 100       ALL 100       ALL 100            1.25
+ RECEPTACLES         Z       10 100       ALL  50       ALL 100            1.00
+ OFFICE EQUIPMENT    K      ALL 100       ALL 100       ALL 100            1.00
+ HEATING             Z      ALL 100       ALL 100       ALL 100            1.25
+ CAPACITORS          Z      ALL 100       ALL 100       ALL 100            1.35
+ SPACE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+ SPARE               K      ALL 100       ALL 100       ALL 100            1.00
+
+
+ NOTES:
+     1) LARGEST MOTOR CIRCUIT IDENTIFIED AND USED TO CALCULATE DESIGN LOAD BASED ON NEC ART 430.
+     2) MULTI-LEVEL DEMAND AND DESIGN FACTORS APPLIED AT EACH LOAD BUS.
+     3) LOAD TOTALS CALCULATED USING COMPLEX ADDITION BASED ON POWER FACTOR.

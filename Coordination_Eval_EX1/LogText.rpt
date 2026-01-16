@@ -1,0 +1,33 @@
+  Log Report Saved in : C:\PTW32\Projects\Coordination_Eval_EX1\LogText.rpt
+  System: Load Analysis Includes All Loads
+  System: May 01, 2017     14:26:01
+  System: <<< Running Demand Load Study >>>
+  System: May 01, 2017     14:26:01  Begin Demand Load Analysis
+  System: May 01, 2017     14:26:01  Finish Demand Load Reading Input Data
+  System: May 01, 2017     14:26:01  Finish Demand Load Find Loops
+  System: May 01, 2017     14:26:01  End Demand Load Analysis
+  System:   Writing Demand Load Report: 
+  System:   Demand Load Study Report Saved in: 
+  System: C:\PTW32\PROJECTS\COORDINATION_EVAL_EX1\DL.RPT
+  System: May 01, 2017     14:26:01
+  System: <<< End Demand Load Study >>>
+  System: <<< Running Newton Load Flow Study  >>>
+  System: May 01, 2017     14:26:01
+  System: <<< Running Load Flow >>>
+  System: May 01, 2017     14:26:01 End of Load Flow Input Data Reading
+  System:   Writing Load Flow Report: 
+  System:   Load Flow Study Report Saved in: 
+  System: C:\PTW32\PROJECTS\COORDINATION_EVAL_EX1\LF.RPT
+  System: May 01, 2017     14:26:01
+  System: <<< End Load Flow Study >>>
+  System: May 01, 2017     14:26:01
+  System: <<< Running Short-Circuit Study >>>
+   Running 3PH fault...  
+   Writing to Report and Data Base...  
+   Running SLG fault...  
+   Writing to Report and Data Base...  
+   Fault studies completed ...  
+  System:   Short-Circuit Study Report Saved In: 
+  System: C:\PTW32\PROJECTS\COORDINATION_EVAL_EX1\SC.RPT
+  System: May 01, 2017     14:26:01
+  System: <<< End Short-Circuit Study >>>

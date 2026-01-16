@@ -1,0 +1,80 @@
+ -----------------------------------------------------------------------------------------
+ Device Name:     MCC Main                                  TCC Name:         EX1-MTR.tcc
+ Bus Name:        MCC Bus                                   Bus Voltage:      480.0V
+ Function Name:   Phase
+ Manufacturer:    CUTLER-HAMMER
+ Description:     LSI, 800-6000AF
+ Type:            Magnum DS, DT 1150/1150i                                     
+ AIC Rating:      100kA ShortTime:85                        Fault Duty:       26450.2A
+ Frame:           MDS-C20 508V 2000A                        Tcc Current Multiplier: 1
+ Tcc Time Multiplier: 1                                     Tcc Time Adder:       0
+ Sensor:          2000A
+ Plug:            2000A
+ Setting: 1) LTPU, (0.4 - 1 x In)   0.950 (1900A)
+          2) LTD-I2T, (2-24s)       4
+          3) STPU, (1600-2500A SF   9 (17100A)
+          4) STD-I2T, (0.1 - 0.5s   0.1         I^s t Out
+          5) INST, (1600-2500A ST   OFF
+ 
+ -----------------------------------------------------------------------------------------
+ Device Name:     Feeder Cable                              TCC Name:         EX1-MTR.tcc
+ Bus Name:        MCC Bus                                   Bus Voltage:      480.0V
+                                                            Tcc Current Multiplier: 1
+ Tcc Time Multiplier: 1                                     Tcc Time Adder:       0
+ Description:     Cable Damage Curve                        Qty/Ph:           1
+ Size:            4/0
+ Material:        Copper                                    Cont. Temp:       90 deg C.
+ Total Ampacity:  260.0                                     Damage Temp:      150 deg C.
+ -----------------------------------------------------------------------------------------
+ Device Name:     Motor OL                                  TCC Name:         EX1-MTR.tcc
+ Bus Name:        Motor Bus                                 Bus Voltage:      480.0V
+ Function Name:   Phase
+ Manufacturer:    MOL
+ Description:     
+ Type:            Class 10                                  Class Desc:       Motor O/L
+ AIC Rating:      N/A                                       Fault Duty:       25071.1A
+ Motor FLA:       120.60A                                   Tcc Current Multiplier: 1
+ Tcc Time Multiplier: 1                                     Tcc Time Adder:       0
+ Overload Factor: 1.15
+ Setting: 1) Class 10                
+ 
+ -----------------------------------------------------------------------------------------
+ Device Name:     Motor MCP                                 TCC Name:         EX1-MTR.tcc
+ Bus Name:        Motor Bus                                 Bus Voltage:      480.0V
+ Function Name:   Phase
+ Manufacturer:    CUTLER-HAMMER
+ Description:     150A (450-1550A Inst)
+ Type:            MCP                                                          
+ AIC Rating:      30kA                                      Fault Duty:       25071.1A
+ Frame:           MCP 480V 150A                             Tcc Current Multiplier: 1
+ Tcc Time Multiplier: 1                                     Tcc Time Adder:       0
+ Setting: 1) INST (450-1550A)       580A (580A)
+ 
+ -----------------------------------------------------------------------------------------
+ Device Name:     Motor                                     TCC Name:         EX1-MTR.tcc
+ Bus Name:        Motor Bus                                 Bus Voltage:      480.0V
+                                                            Tcc Current Multiplier: 1
+ Tcc Time Multiplier: 1                                     Tcc Time Adder:       0
+ Description:     Motor Starting Curve                      Inrush:           6.5 (783.9A)
+ Rated Size:      100HP     (1 of 1 Plotted)                FLA+Load Adder:   120.6A + 0.0A
+ Power Factor:    0.8                                       Starting Time:    10.00s
+ Efficiency:      0.93                                      Full Voltage (Square Transient)
+ -----------------------------------------------------------------------------------------
+ Device Name:     Feeder CB                                 TCC Name:         EX1-MTR.tcc
+ Bus Name:        MCC Bus                                   Bus Voltage:      480.0V
+ Function Name:   Phase
+ Manufacturer:    CUTLER-HAMMER
+ Description:     LSI, 63-600A
+ Type:            HLD, Optim 550/750/1050                                      
+ AIC Rating:      65kA ShortTime:3                          Fault Duty:       26450.2A
+ Frame:           HLD 480V 250A                             Tcc Current Multiplier: 1
+ Tcc Time Multiplier: 1                                     Tcc Time Adder:       0
+ Sensor:          250A
+ Plug:            225A
+ Setting: 1) LTPU (0.4-1.0 x P)     1 (225A)
+          2) LTD I2t (2-24 Sec.)    24
+          3) STPU (1.5-8 x LTPU)    8 (1800A)
+          4) STD (0.1-0.5 Sec.)     0.21        I^s t Out
+          5) INST (2-8 x P)         8 (1800A)
+          6) INST (1.0 x ST Fixed   Fixed (3000A)
+ 

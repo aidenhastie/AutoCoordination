@@ -1,0 +1,191 @@
+
+
+
+
+
+
+ 
+ 
+ 
+ May 01, 2017     14:26:01
+
+
+ ------------------------------------------------------------------------------
+ ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL
+ INTERPRETATION AND APPLICATION BY A REGISTERED ENGINEER ONLY
+ SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+ FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+ ------------------------------------------------------------------------------
+ SKM POWER*TOOLS FOR WINDOWS
+ LOAD FLOW AND VOLTAGE DROP ANALYSIS REPORT
+ COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2016
+ ------------------------------------------------------------------------------
+
+
+
+May 01, 2017     14:26:01                                                     PAGE 2
+ 
+ 
+ 
+
+
+
+           *** SOLUTION COMMENTS ***
+           =========================
+
+      SOLUTION PARAMETERS
+
+      BRANCH VOLTAGE CRITERIA                   :  3.00 %
+      BUS VOLTAGE CRITERIA                      :  5.00 %
+
+      UTILITY IMPEDANCE                         : YES
+      TRANSFORMER PHASE SHIFT                   : NO 
+      LTC TRANSFORMER                           : NO 
+      CALCULATION NETHOD                        : Newton Method
+      SOLUTION METHOD                           : EXACT        
+      ALL PU VALUES ARE EXPRESSED ON A 100 MVA BASE
+      LOAD FLOW IS BASED ON CONNECTED LOADS.
+      LOAD ANALYSIS INCLUDES ALL LOADS.
+      <<PERCENT VOLTAGE DROPS ARE BASED ON NOMINAL DESIGN VOLTAGES>>
+
+
+
+        SWING GENERATORS
+ SOURCE NAME       VOLTAGE  ANGLE
+ ================================
+ Utility         1.000    0.00  
+
+
+                          PV GENERATORS
+ SOURCE NAME       VOLTAGE   kW     kVARMIN  kVARMAX  PARTICIPATION
+ ==================================================================
+
+
+         PQ GENERATORS          
+ SOURCE NAME         kW     kVAR
+ ===============================
+
+
+
+ BUS VOLTAGE CONVERGENCY CRITERIA:   0.00001000  PU
+
+ LARGEST BUS VOLTAGE MISMATCH Motor Bus      -0.00614386  PU
+ LARGEST BUS VOLTAGE MISMATCH Motor Bus      -0.00000031  PU
+
+
+
+May 01, 2017     14:26:01                                                     PAGE 3
+ 
+ 
+ 
+
+
+
+
+ BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS (SWING GENERATORS)
+ ***********************************************************************************
+ SOURCE          VOLTAGE  ANGLE        KW       KVAR      VD%  (UTILITY IMPEDANCE)
+
+ Utility         1.000    0.00       80.31     60.57     0.29  Gen Z Ignored 
+
+
+
+May 01, 2017     14:26:01                                                     PAGE 4
+ 
+ 
+ 
+
+ BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS (PV GENERATOR SCHEDULE REPORT)
+ ***********************************************************************************
+                          ---VOLTAGE---     -KVAR LIMITS-         ---ACTUAL----
+ PV SOURCE NAME           SCHED. ACTUAL     MIN       MAX         KW       KVAR
+
+
+
+ BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS (PQ GENERATOR REPORT)
+ ***********************************************************************************
+ SOURCE          VOLTAGE  ANGLE        KW       KVAR      VD%  
+
+
+
+
+
+May 01, 2017     14:26:01                                                     PAGE 5
+ 
+ 
+ 
+
+                 BALANCED VOLTAGE DROP AND LOAD FLOW ANALYSIS 
+ ************************************************************************************************
+ VOLTAGE EFFECT ON LOADS MODELED
+ VOLTAGE DROP CRITERIA: BRANCH =  3.00%   BUS =  5.00%
+
+
+ ==== BUS: MCC Bus        DESIGN VOLTS:      480 BUS VOLTS:      477 %VD:  0.58  Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.994 ANGLE:  -0.3  DEGREES
+
+  LOAD   TO: Motor Bus      Feeder Cable   FEEDER AMPS:   121.3 VOLTAGE DROP:      0.  %VD:  0.04
+  PROJECTED POWER FLOW:     80.2  KW     60.2  KVAR    100.3  KVA     0.80  LAGGING
+  LOSSES THRU FEEDER:        0.0  KW      0.0  KVAR      0.0  KVA
+
+  LOAD FROM: Primary Bus    XMFR           TRANSF AMPS:   121.3 VOLTAGE DROP:      1.  %VD:  0.28
+  PROJECTED POWER FLOW:     80.2  KW     60.2  KVAR    100.3  KVA     0.80  LAGGING
+  LOSSES THRU TRANSF:        0.1  KW      0.4  KVAR      0.4  KVA
+
+
+ ==== BUS: Motor Bus      DESIGN VOLTS:      480 BUS VOLTS:      477 %VD:  0.61  Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.994 ANGLE:  -0.3  DEGREES
+
+  LOAD FROM: MCC Bus        Feeder Cable   FEEDER AMPS:   121.3 VOLTAGE DROP:      0.  %VD:  0.04
+  PROJECTED POWER FLOW:     80.2  KW     60.2  KVAR    100.3  KVA     0.80  LAGGING
+  LOSSES THRU FEEDER:        0.0  KW      0.0  KVAR      0.0  KVA
+
+  BRANCH DIVERSITY LOAD:    80.2  KW     60.2  KVAR
+
+ ==== BUS: Primary Bus    DESIGN VOLTS:    13800 BUS VOLTS:    13759 %VD:  0.29  Freq.: 60.000
+ ======================== PU BUS VOLTAGE:  0.997 ANGLE:  -0.2  DEGREES
+
+  LOAD FROM: BUS-0004       Main Feeder    FEEDER AMPS:     4.2 VOLTAGE DROP:      0.  %VD:  0.00
+  PROJECTED POWER FLOW:     80.3  KW     60.6  KVAR    100.6  KVA     0.80  LAGGING
+  LOSSES THRU FEEDER:        0.0  KW      0.0  KVAR      0.0  KVA
+
+  LOAD   TO: MCC Bus        XMFR           TRANSF AMPS:     4.2 VOLTAGE DROP:     39.  %VD:  0.28
+  PROJECTED POWER FLOW:     80.3  KW     60.6  KVAR    100.6  KVA     0.80  LAGGING
+  LOSSES THRU TRANSF:        0.1  KW      0.4  KVAR      0.4  KVA
+
+
+
+
+
+May 01, 2017     14:26:01                                                     PAGE 6
+ 
+ 
+ 
+
+           BALANCED VOLTAGE DROP AND LOAD FLOW BUS DATA SUMMARY 
+ ***********************************************************************
+   BUS NAME      BASE VOLT PU VOLT      BUS NAME      BASE VOLT PU VOLT
+   MCC Bus            480.  0.9942      Motor Bus          480.  0.9939
+   Primary Bus      13800.  0.9971
+
+
+
+May 01, 2017     14:26:01                                                     PAGE 7
+ 
+ 
+ 
+
+                  BALANCED VOLTAGE DROP AND LOAD FLOW BRANCH DATA SUMMARY
+ ***************************************************************************************
+ BRANCH NAME    FROM NAME      TO NAME        TYPE     VD%     AMPS      KVA  RATING%
+ Feeder Cable   MCC Bus        Motor Bus      FDR     0.04   121.35   100.30    46.67
+ Main Feeder    BUS-0004       Primary Bus    FDR     0.00     4.22   100.59     4.22
+ XMFR           Primary Bus    MCC Bus        TX2     0.28     4.22   100.59     6.73
+
+
+ NOTE: FDR RATING% = % AMPS RATING BASED ON LIBRARY FLA OR BRANCH INPUT FLA
+       TX2 RATING% = % KVA RATING BASED ON TRANSFORMER NOM/FL KVA
+
+
+ *** T O T A L   S Y S T E M   L O S S E S *** 
+              0. KW        0. KVAR
